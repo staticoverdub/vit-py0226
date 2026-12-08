@@ -16,7 +16,7 @@ print(f"Person picker has these functions: {dir(person_picker)}")
 
 # print(f"Random number:{random.randint(0, 100)}")
 
-students = ['Jenny', 'Kevin', 'Tyler', 'Jael']
+students = ['Alex', 'Jordan', 'Sam', 'Taylor']
 
 print(picker(students))
 

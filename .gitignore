@@ -1,0 +1,4 @@
+
+# Virtual environment and macOS clutter
+vit.venv/
+.DS_Store
